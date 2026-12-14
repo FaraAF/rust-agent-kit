@@ -1,0 +1,14 @@
+{
+  "skills": {
+    "rust-best-practices": {
+      "repo": "morganlinton/BeautifulRust",
+      "path": "skills/rust-best-practices",
+      "commit": "355776404b0a115df476401f86e3cbe2bc9cd15d"
+    },
+    "rust-review": {
+      "repo": "morganlinton/BeautifulRust",
+      "path": "skills/rust-review",
+      "commit": "355776404b0a115df476401f86e3cbe2bc9cd15d"
+    }
+  }
+}

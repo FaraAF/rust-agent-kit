@@ -1,0 +1,9 @@
+# rust-agent-kit
+
+Skills, subagents and reference notes for my Rust coding agent in Claude Code and Grok Build (formerly Cursor).
+My `homelab` repo copies `skills/` and `agents/` into its `.claude/` folder with `scripts/sync-kit.sh`.
+This repo is public, so nothing private goes in: `scripts/validate.py` fails on private IPs, keys and tokens.
+Automation PRs (label `needs-review`) are drafted by Perplexity only when an upstream source changes, and wait for my review.
+`skills/rust-best-practices` and `skills/rust-review` are vendored from [BeautifulRust](https://github.com/morganlinton/BeautifulRust) under the MIT license.
+
+Setup: [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) (what's left) and [docs/setup-guide.md](docs/setup-guide.md) (full research report).
