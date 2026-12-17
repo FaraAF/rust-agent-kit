@@ -7,3 +7,5 @@ Automation PRs (label `needs-review`) are drafted by Perplexity only when an ups
 `skills/rust-best-practices` and `skills/rust-review` are vendored from [BeautifulRust](https://github.com/morganlinton/BeautifulRust) under the MIT license.
 
 Setup: [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) (what's left) and [docs/setup-guide.md](docs/setup-guide.md) (full research report).
+
+Ideas to try later: [ideas/](ideas/), one file each, written so a Claude Code session can pick it up and test it.
