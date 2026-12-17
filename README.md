@@ -1,5 +1,7 @@
 # rust-agent-kit
 
+Author: Fara
+
 Skills, subagents and reference notes for my Rust coding agent in Claude Code and Grok Build (formerly Cursor).
 My `homelab` repo copies `skills/` and `agents/` into its `.claude/` folder with `scripts/sync-kit.sh`.
 This repo is public, so nothing private goes in: `scripts/validate.py` fails on private IPs, keys and tokens.
