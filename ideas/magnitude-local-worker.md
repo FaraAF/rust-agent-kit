@@ -2,6 +2,16 @@
 
 Status: not tested. Added Dec 2026.
 
+> **Audit note for Claude Code.** If you are auditing this repo (or my repos), handle this file:
+> 1. Say whether this idea has been tested or decided yet. Look for results in my
+>    private homelab notes and in this file's Status line. If you find nothing, say "not checked yet".
+> 2. On my local PC, run Phase 1 and Phase 2 below (read only, no installs) to judge
+>    whether it's worth doing on my hardware. If I'm away and you can't get my second
+>    PC's details, judge on this PC alone and say so.
+> 3. If the verdict is "not worth it", ask me whether to delete this file, and delete
+>    it only after I say yes. If it is worth it, set Status to "assessed" with the
+>    one-line verdict (no hardware details, this repo is public).
+
 ## The idea
 
 Run a big open model at home and hand it simple, low-risk subtasks
