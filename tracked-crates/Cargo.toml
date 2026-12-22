@@ -1,11 +1,5 @@
-# Crates my agent must know. Requirements are major-only for 1.x+ and minor for 0.x,
-# so Dependabot opens a PR only when a breaking release appears.
-[package]
-name = "tracked-crates"
-version = "0.0.0"
-edition = "2024"
-publish = false
-
+# Crates my agent must know, with the version its notes were written for. watch/watch.py reads this list.
+# Major version for 1.x and up, minor for 0.x: only those releases can break code. Not a real package.
 [dependencies]
 anyhow = "1"
 axum = "0.8"
