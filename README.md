@@ -11,3 +11,5 @@ Automation PRs (label `needs-review`) are drafted by Perplexity only when an ups
 Setup: [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) (what's left) and [docs/setup-guide.md](docs/setup-guide.md) (full research report).
 
 Ideas to try later: [ideas/](ideas/), one file each, written so a Claude Code session can pick it up and test it. Audits: each idea file says how to check it and when to delete it.
+
+License: [MIT](LICENSE). Third-party skills under `skills/` keep their own licenses (see the LICENSE files inside them).
