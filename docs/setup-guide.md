@@ -1,3 +1,5 @@
+> **2026-12-21:** the Perplexity and Notion watcher in Part 2 was replaced by a weekly check with no API key (`watch/watch.py`). Skip its secrets, labels and steps. The rest still applies.
+
 # Build a self-checking Rust agent workspace
 
 **Cursor is now Grok Build.** SpaceX completed its purchase of Cursor in August 2026 and renamed the desktop app around 30 November. The Grok Build docs still use `.cursor/` paths, and the app reads Claude Code's `.claude/skills/` and `.claude/agents/` folders, so one repo can still serve both tools. You asked how someone who has never written Rust should set up an AI "Rust developer" that works in Claude Code and Grok Build, built on Lauren Tan's pstack principles. You also asked how to keep its skills and references current cheaply with Perplexity, and where that repo should live.

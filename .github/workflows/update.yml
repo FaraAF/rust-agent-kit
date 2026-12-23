@@ -1,43 +1,19 @@
 name: update
 on:
   schedule:
-    - cron: "17 6 * * *"             # daily free check, 06:17 UTC; no LLM unless something changed
-  push:
-    branches: [main]
-    paths: ["tracked-crates/Cargo.toml"]   # a merged Dependabot bump is the event
-  issues:
-    types: [labeled]                  # labelling an issue "research" is the event
+    - cron: "23 13 * * 1"   # Mondays, early morning in California
   workflow_dispatch:
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
   issues: write
 concurrency:
   group: kit-update
-  cancel-in-progress: false
 jobs:
   update:
-    if: github.event_name != 'issues' || github.event.label.name == 'research'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 2
-      - name: Run the watcher
+      - uses: actions/checkout@v7
+      - run: python3 watch/watch.py
         env:
           GH_TOKEN: ${{ github.token }}
-          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_TASKS_DB_ID: ${{ secrets.NOTION_TASKS_DB_ID }}
-          NOTION_TITLE_PROP: ${{ vars.NOTION_TITLE_PROP }}
-          EVENT: ${{ github.event_name }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          case "$EVENT" in
-            push)   python3 watch/watch.py crates ;;
-            issues) python3 watch/watch.py research "$ISSUE_NUMBER" ;;
-            *)      python3 watch/watch.py daily ;;
-          esac

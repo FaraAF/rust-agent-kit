@@ -1,15 +1,6 @@
-# UNVERIFIED: how Dependabot treats a Cargo.toml with no Cargo.lock. Check the first week's PRs.
 version: 2
 updates:
-  - package-ecosystem: "cargo"
-    directory: "/tracked-crates"
-    schedule:
-      interval: "weekly"
-    labels: ["crate-bump"]
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-patch"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
