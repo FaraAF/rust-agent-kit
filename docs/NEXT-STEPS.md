@@ -29,22 +29,3 @@ mkdir -p ~/code && cd ~/code && gh repo clone rust-agent-kit && cd rust-agent-ki
 7. Under Target branches, click **Add target → Include default branch**.
 8. Tick **Restrict deletions**, **Block force pushes** and **Require a pull request before merging** (required approvals: **0**). Leave status checks unticked.
 9. Click **Create**.
-
-## B. Put homelab on GitHub
-
-`homelab` already exists on the PC but has no copy anywhere else, so its CI has never run.
-
-10. Go to it, and check its history for keys. Go on only if it says `no leaks found`.
-```powershell
-cd C:\dev\repos\homelab
-winget install --id Gitleaks.Gitleaks -e
-gitleaks git --redact .
-```
-11. Create the private repo and push.
-```powershell
-gh repo create homelab --private --source . --remote origin --push
-```
-12. Watch its first CI run.
-```powershell
-gh run watch
-```
